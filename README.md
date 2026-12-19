@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.mutasim.top">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1200&color=F78C6C&center=true&vCenter=true&width=680&height=50&lines=%F0%9F%91%8B+Welcome+to+my+corner+of+GitHub%21+%D9%85%D8%B1%D8%AD%D8%A8%D8%A7;I+write+Go+so+I+can+say+if+err+%21%3D+nil+400+times+a+day;It+works+on+my+machine...+so+I+shipped+the+machine+%F0%9F%90%B3;kubectl+get+pods+%E2%86%92+CrashLoopBackOff+%F0%9F%98%AD;Fixing+bugs+I+wrote+5+minutes+ago+%F0%9F%90%9B;Powered+by+coffee+%E2%98%95+and+git+push+--force" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1200&color=F78C6C&center=true&vCenter=true&width=680&height=50&lines=Welcome+to+my+corner+of+GitHub%21+%F0%9F%91%8B;Building+small%2C+cozy+apps+with+care+%E2%98%81%EF%B8%8F;Powered+by+coffee+%E2%98%95+and+git+push+--force;Deploying+on+Friday.+Pray+for+me+%F0%9F%99%8F;Ctrl%2BC%2C+Ctrl%2BV%2C+Ctrl%2BPray+%F0%9F%99%8F;There%27s+no+place+like+127.0.0.1+%F0%9F%8F%A0;Swift+by+day%2C+Rust+by+night+%F0%9F%8C%99" alt="Typing SVG" />
   </a>
 </p>
 <hr>
@@ -62,7 +62,7 @@ fn main() {
 
 <a href="mailto:qmutasim77@gmail.com" title="Email me">
   <img src="https://img.icons8.com/fluency/96/gmail-new.png" alt="Gmail" width="26" height="26" />
-</a>&nbsp;
+</a>
 <a href="https://www.mutasim.top/contact" target="_blank" title="mutasim.top">
   <img src="https://img.icons8.com/fluency/96/internet.png" alt="Website" width="26" height="26" />
 </a>
